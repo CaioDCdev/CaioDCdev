@@ -9,9 +9,6 @@
 
 Construindo minha trajetória em tecnologia por meio de projetos acadêmicos, estudos e desenvolvimento prático.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-castro-dev)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferreira.castro.caio@gmail.com)
-
 </div>
 
 ---
@@ -65,11 +62,18 @@ Estou organizando meus projetos acadêmicos e pessoais para compartilhar as solu
 Em breve, esta seção apresentará os principais projetos do meu portfólio.
 
 ---
-
 <div align="center">
 
-### Vamos nos conectar?
+### Contato
 
-[LinkedIn](https://www.linkedin.com/in/caio-castro-dev) • [E-mail](mailto:ferreira.castro.caio@gmail.com)
+<a href="https://www.linkedin.com/in/caio-castro-dev">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:ferreira.castro.caio@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+<a href="https://www.instagram.com/Caio_Castro.11">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
 
 </div>
