@@ -55,25 +55,39 @@ Centro Universitário FEI
 - Lógica e Sistemas Digitais
 - Modelagem Matemática
 
-## Projetos em destaque
 
-Estou organizando meus projetos acadêmicos e pessoais para compartilhar as soluções desenvolvidas, as tecnologias utilizadas e os aprendizados de cada experiência.
+## 🚀 Projetos em destaque
 
-Em breve, esta seção apresentará os principais projetos do meu portfólio.
+Aqui estão alguns dos projetos e atividades que desenvolvi durante minha trajetória acadêmica e meus estudos em programação.
 
----
-<div align="center">
+### 🌱 Transformando Hábitos
 
-### Contato
+Site sobre criação e desenvolvimento de hábitos, com conteúdos relacionados ao comportamento, à produtividade e à melhoria da rotina.
 
-<a href="https://www.linkedin.com/in/caio-castro-dev">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:ferreira.castro.caio@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-<a href="https://www.instagram.com/Caio_Castro.11">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
+**Tecnologias:** HTML, CSS e JavaScript.
 
-</div>
+[🔗 Ver projeto](https://github.com/CaioDCdev/transformando-habitos) | [🌐 Acessar site](https://caiodcdev.github.io/transformando-habitos/)
+
+### 💻 Portfólio Pessoal
+
+Projeto acadêmico desenvolvido na FEI para apresentar minha trajetória, conhecimentos técnicos, habilidades e experiências na graduação.
+
+**Tecnologia:** HTML5.
+
+[🔗 Ver projeto](https://github.com/CaioDCdev/Portfolio-pessoal) | [🌐 Acessar site](https://caiodcdev.github.io/Portfolio-pessoal/)
+
+### 📚 Programação Full Stack | FEI
+
+Repositório com exercícios, atividades práticas e projetos desenvolvidos durante a disciplina de Programação Full Stack.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+[🔗 Ver repositório](https://github.com/CaioDCdev/fullstack301)
+
+### 🐍 Fundamentos de Algoritmos | Python
+
+Exercícios acadêmicos de lógica de programação, estruturas de repetição, funções, listas, matrizes e outros fundamentos de algoritmos.
+
+**Linguagem:** Python.
+
+[🔗 Ver repositório](https://github.com/CaioDCdev/aula-3-python)
