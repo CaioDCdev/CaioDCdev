@@ -68,13 +68,15 @@ Site sobre criação e desenvolvimento de hábitos, com conteúdos relacionados 
 
 [🔗 Ver projeto](https://github.com/CaioDCdev/transformando-habitos) | [🌐 Acessar site](https://caiodcdev.github.io/transformando-habitos/)
 
-### 💻 Portfólio Pessoal
 
-Projeto acadêmico desenvolvido na FEI para apresentar minha trajetória, conhecimentos técnicos, habilidades e experiências na graduação.
+### 💻 Portfólio Web | Projetos Acadêmicos
 
-**Tecnologia:** HTML5.
+Portfólio de projetos desenvolvidos durante minha graduação em Ciência da Computação na FEI, reunindo atividades práticas de programação, desenvolvimento web e lógica de programação.
 
-[🔗 Ver projeto](https://github.com/CaioDCdev/Portfolio-pessoal) | [🌐 Acessar site](https://caiodcdev.github.io/Portfolio-pessoal/)
+**Tecnologias:** HTML, CSS e JavaScript.
+
+[🔗 Ver repositório](https://github.com/CaioDCdev/portfolio-web) | [🌐 Acessar site](https://caiodcdev.github.io/portfolio-web/)
+
 
 ### 📚 Programação Full Stack | FEI
 
